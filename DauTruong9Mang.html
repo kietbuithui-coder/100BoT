@@ -12932,8 +12932,8 @@ const A = { jsx: tn.jsx, jsxs: tn.jsxs, Fragment: tn.Fragment },
       id: "tabby",
       n: "Mèo Vằn",
       ic: "🐱",
-      d: "+12% tốc đánh, +15 máu, +4% tốc chạy",
-      mods: { as: 0.12, hp: 15, spd: 0.04 },
+      d: "+24% tốc đánh, +5% tốc chạy, +10 máu. Mỗi đòn thứ 4 gây thêm 60% sát thương.",
+      mods: { as: 0.24, spd: 0.05, hp: 10 },
       pal: {
         fur: "#e8963c",
         dark: "#8a4a18",
@@ -12946,8 +12946,8 @@ const A = { jsx: tn.jsx, jsxs: tn.jsxs, Fragment: tn.Fragment },
       id: "black",
       n: "Mèo Đen",
       ic: "🐈‍⬛",
-      d: "+6 may mắn, +6% chí mạng. +20% sát thương trong bóng tối",
-      mods: { luck: 6, crit: 0.06, hp: -8 },
+      d: "+12% chí mạng, +30% sát thương chí mạng. +25% sát thương trong bóng tối; chí mạng lên mục tiêu dưới 35% máu gây thêm 30%.",
+      mods: { crit: 0.12, cdm: 0.3, hp: -8 },
       dark: !0,
       pal: {
         fur: "#3a3a4c",
@@ -12961,8 +12961,8 @@ const A = { jsx: tn.jsx, jsxs: tn.jsxs, Fragment: tn.Fragment },
       id: "siamese",
       n: "Mèo Xiêm",
       ic: "😽",
-      d: "+18% tốc chạy, +6% chí mạng, +2% né, -12 máu",
-      mods: { spd: 0.18, crit: 0.06, dodge: 0.02, hp: -12 },
+      d: "+22% tốc chạy, +4% né, +5% tốc đánh. Sát thương tăng theo tốc chạy (tối đa +30%).",
+      mods: { spd: 0.22, dodge: 0.04, as: 0.05 },
       pal: {
         fur: "#f2e6d0",
         dark: "#4a3a34",
@@ -12975,8 +12975,8 @@ const A = { jsx: tn.jsx, jsxs: tn.jsxs, Fragment: tn.Fragment },
       id: "maine",
       n: "Maine Coon",
       ic: "🦁",
-      d: "+55 máu, +5 giáp, +10% kích thước, -6% tốc chạy",
-      mods: { hp: 55, armor: 5, size: 0.1, spd: -0.06 },
+      d: "+80 máu, +9 giáp, +20% kích thước, -8% tốc chạy. Giáp tăng thêm theo máu tối đa.",
+      mods: { hp: 80, armor: 9, size: 0.2, spd: -0.08 },
       pal: {
         fur: "#9a7550",
         dark: "#4a3020",
@@ -12989,8 +12989,8 @@ const A = { jsx: tn.jsx, jsxs: tn.jsxs, Fragment: tn.Fragment },
       id: "bengal",
       n: "Mèo Bengal",
       ic: "🐆",
-      d: "+14% tốc đánh, +4% sát thương, +3% né",
-      mods: { as: 0.14, dmg: 0.04, dodge: 0.03 },
+      d: "+26% sát thương, +6% kích thước, -16% tốc đánh. Đòn đầu tiên lên mỗi kẻ địch gây thêm 30%.",
+      mods: { dmg: 0.26, size: 0.06, as: -0.16 },
       pal: {
         fur: "#e0a84e",
         dark: "#3a2408",
@@ -13003,8 +13003,8 @@ const A = { jsx: tn.jsx, jsxs: tn.jsxs, Fragment: tn.Fragment },
       id: "persian",
       n: "Mèo Ba Tư",
       ic: "🔮",
-      d: "+26% phép thuật, +30 mana, +2 hồi mana/giây, -8 máu",
-      mods: { mag: 0.26, mp: 30, mpr: 2, hp: -8 },
+      d: "+32% phép thuật, +40 mana, +3 hồi mana/giây, -10 máu. Trên 60% mana: +12% sát thương phép.",
+      mods: { mag: 0.32, mp: 40, mpr: 3, hp: -10 },
       pal: {
         fur: "#ececf8",
         dark: "#9a9ab8",
@@ -13017,8 +13017,8 @@ const A = { jsx: tn.jsx, jsxs: tn.jsxs, Fragment: tn.Fragment },
       id: "calico",
       n: "Mèo Tam Thể",
       ic: "🍀",
-      d: "+12 may mắn, +25% vàng, +10 máu",
-      mods: { luck: 12, gold: 0.25, hp: 10 },
+      d: "+40% vàng, +10 may mắn, +10 máu. Mỗi mạng hạ nhận thêm 1 vàng.",
+      mods: { gold: 0.4, luck: 10, hp: 10 },
       pal: {
         fur: "#f6f2ea",
         dark: "#c8742c",
@@ -13031,14 +13031,28 @@ const A = { jsx: tn.jsx, jsxs: tn.jsxs, Fragment: tn.Fragment },
       id: "sphynx",
       n: "Mèo Sphynx",
       ic: "👽",
-      d: "+9% né, +4% đỡ đòn, +2% hút máu, +5% tốc chạy, -18 máu",
-      mods: { dodge: 0.09, parry: 0.04, ls: 0.02, spd: 0.05, hp: -18 },
+      d: "+12% né, +10% đỡ đòn, -14 máu. Sát thương tăng theo né và đỡ đòn (tối đa +25%).",
+      mods: { dodge: 0.12, parry: 0.1, hp: -14 },
       pal: {
         fur: "#dcae9e",
         dark: "#a87868",
         belly: "#f0d0c0",
         ear: "#e89aa8",
         eye: "#5ae0e8",
+      },
+    },
+    {
+      id: "sacred",
+      n: "Mèo Bastet",
+      ic: "🐈",
+      d: "+1 triệu hồi, +35% sức mạnh đồng đội, +10% phép thuật, +15 máu. Tự triệu hồi 1 mèo con; nếu chết sẽ triệu hồi lại sau 25 giây.",
+      mods: { summon: 1, ally: 0.35, mag: 0.1, hp: 15 },
+      pal: {
+        fur: "#d8b878",
+        dark: "#7a5a30",
+        belly: "#f6e8c8",
+        ear: "#e0a0a0",
+        eye: "#5ae0c0",
       },
     },
   ],
@@ -19579,7 +19593,7 @@ class Xm {
           ]),
         (s.dmg +=
           [0, 0, 0.1, 0.2, 0.4][(this.sk("nightvision")?.lv || 1) - 1])),
-      o.dark && r && (s.dmg += 0.2),
+      o.dark && r && (s.dmg += 0.25),
       this.art("shades") && r && (s.dmg += 0.25),
       n.stance > 0 &&
         ((s.luck += n.stance), (s.dmg += n.stance * 0.01)),
@@ -19617,6 +19631,11 @@ class Xm {
       (s.summon = Math.min(4, Math.max(0, Math.round(s.summon)))),
       (s.hp *= 1 + 0.025 * Math.max(0, this.wave - 1)),
       this.ups.u_hp && (s.hp *= 1 + 0.04 * this.ups.u_hp),
+      o.id === "siamese" &&
+        (s.dmg += Math.min(0.3, Math.max(0, s.spd - 1) * 0.5)),
+      o.id === "sphynx" &&
+        (s.dmg += Math.min(0.25, (s.dodge + s.parry) * 0.5)),
+      o.id === "maine" && (s.armor += Math.max(0, Math.floor(s.hp / 70))),
       (n.s = s),
       (n.scale = s.size),
       Math.abs(s.hp - n.maxHp) > 0.01)
@@ -19802,6 +19821,12 @@ class Xm {
           (n.fx.curse ? 0.25 * Ut(n.fx.curse, 1.8) : 0),
       v = !s.nc && (!!s.fc || Qt() < p);
     v && (m *= i.cdm);
+    if (r !== "ally") {
+      if (this.trait === "black" && v && n.hp < n.maxHp * 0.35) m *= 1.3;
+      if (this.trait === "persian" && o === "magic" && this.p.mp > i.mp * 0.6)
+        m *= 1.12;
+      if (this.trait === "bengal" && !n.trFirst) ((n.trFirst = 1), (m *= 1.3));
+    }
     let _ = !1;
     if (
       (this.p.fx.schrod &&
@@ -19880,6 +19905,7 @@ class Xm {
       (n.hp = 0),
       (n.dT = 0),
       this.kills++,
+      this.trait === "calico" && this.gold++,
       this.burst(
         n.x,
         n.y - 6,
@@ -20259,6 +20285,27 @@ class Xm {
     }
     return (this.vf("puff", s, i, { r: 14, t: 0.3 }), r);
   }
+  spawnTraitPet() {
+    const s = this.p,
+      i = s.s;
+    return (this.traitPet = this.ally("kitten", s.x + 18, s.y, {
+      hp: s.maxHp * 0.45 * i.ally,
+      life: 9999,
+      share: 0.6 * i.ally,
+      am: 1.1,
+      rate: 0.45,
+      rng: 16,
+      spd: 100,
+      pal: {
+        fur: "#d8b878",
+        dark: "#7a5a30",
+        belly: "#f6e8c8",
+        ear: "#e0a0a0",
+        eye: "#5ae0c0",
+      },
+      scale: 0.8,
+    }));
+  }
   spawnEnemy(n, s, i) {
     const o = Ti[n],
       r = this.wave,
@@ -20557,7 +20604,7 @@ class Xm {
       const r = this.aim();
       ((i = Math.cos(r)), (o = Math.sin(r)));
     }
-    ((n.dodgeCd = 0.85),
+    ((n.dodgeCd = 1.85),
       (n.wind = 0),
       this.dashP(i, o, 78, 0.22, { inv: !0, roll: !0 }),
       ot("dodge"),
@@ -20832,6 +20879,11 @@ class Xm {
     let p = 1,
       padCrit = !1,
       padRange = 1;
+    let tabby4 = 1;
+    if (this.trait === "tabby") {
+      this.tabbyN = (this.tabbyN || 0) + 1;
+      if (this.tabbyN % 4 === 0) tabby4 = 1.6;
+    }
     const pad = n.fx.stealth;
     (pad &&
       ((p = Math.min(
@@ -20849,7 +20901,7 @@ class Xm {
     const v = n.x,
       _ = n.y - 6,
       E = (d, k = {}) => ({
-        m: d * m * p,
+        m: d * m * p * tabby4,
         src: "basic",
         ...(padCrit ? { fc: !0 } : {}),
         ...k,
@@ -21287,6 +21339,15 @@ class Xm {
         const N = Gt(s, d);
         Math.cos(N) * k.x + Math.sin(N) * k.y > 0.5 &&
           (s.fx.scenting = { t: 0.15, v: 0, n: 1, pw: Ut(s.fx.scent, 1.6) });
+      }
+    }
+    if (this.trait === "sacred") {
+      this.traitPet && this.traitPet.dead && (this.traitPet = null);
+      if (!this.traitPet) {
+        this.petCd = (this.petCd ?? 0) - n;
+        if (this.petCd <= 0) {
+          (this.spawnTraitPet(), (this.petCd = 25));
+        }
       }
     }
     if (
@@ -22175,7 +22236,7 @@ function Km({ h: f, ui: n, paused: s }) {
                       icon: "💨",
                       tag: "F",
                       onDown: p("KeyF"),
-                      cd: Math.max(0, f.p.dodgeCd) / 0.85,
+                      cd: Math.max(0, f.p.dodgeCd) / 1.85,
                       col: "#7fe8ff",
                     },
                     "dash",
@@ -23036,7 +23097,7 @@ function Wm({ cfg: f, onMenu: n }) {
                               className: "absolute inset-x-0 bottom-0",
                               style: {
                                 height:
-                                  Math.min(100, (vt.dodgeCd / 0.85) * 100) +
+                                  Math.min(100, (vt.dodgeCd / 1.85) * 100) +
                                   "%",
                                 background: "rgba(8,6,16,.78)",
                               },
@@ -23144,7 +23205,7 @@ function Wm({ cfg: f, onMenu: n }) {
                         style: {
                           height: "100%",
                           width:
-                            (1 - Math.max(0, vt.dodgeCd) / 0.85) * 100 + "%",
+                            (1 - Math.max(0, vt.dodgeCd) / 1.85) * 100 + "%",
                           background: "#7fe8ff",
                         },
                       }),
