@@ -13397,7 +13397,7 @@ const A = { jsx: tn.jsx, jsxs: tn.jsxs, Fragment: tn.Fragment },
       "Frenzy Swipes",
       1,
       "💢",
-      10,
+      9,
       25,
       "10 nhát chém cực nhanh. Sát thương chuẩn.",
       ["true", "single"],
@@ -17757,7 +17757,11 @@ function Ym(f, n, s) {
                 ),
                 f.strike(
                   g,
-                  m(0.47, { ty: "true", quiet: j < 10 && j % 2 === 1 }),
+                  m(0.47, {
+                    ty: "true",
+                    quiet: j < 10 && j % 2 === 1,
+                    flat: 1,
+                  }),
                 ),
                 ot("slash"),
                 j === maxHits &&
@@ -17779,7 +17783,10 @@ function Ym(f, n, s) {
                     f
                       .circ(g.x, g.y, fin > 1 ? 100 : 70)
                       .forEach((V) =>
-                        f.strike(V, m(0.47 * fin, { ty: "true", quiet: !0 })),
+                        f.strike(
+                          V,
+                          m(0.47 * fin, { ty: "true", quiet: !0, flat: 1 }),
+                        ),
                       ))),
                 g.dead)
               )
@@ -24574,7 +24581,7 @@ Tm.createRoot(document.getElementById("root")).render(
   const RAW = {
     sharpen: { k: "buff", s: "—", n: "+40% ST · +25% xuyên giáp · 6s" },
     predpounce: { k: "phys", c: 2.5, h: 1, s: "2.5× Tấn công × Kích thước", n: "Ghim 2s · Suy Yếu 4s · Sát thương tăng theo kích cỡ" },
-    frenzy: { k: "true", c: 0.47, h: 10, s: "0.47× Tấn công/nhịp", n: "Lv3 nhát cuối +100% · Lv5 +200% + lan 100px" },
+    frenzy: { k: "true", c: 0.47, h: 10, s: "0.47× Tấn công/nhịp +1", n: "+1 sát thương mỗi nhát · Lv3 nhát cuối +100% · Lv5 +200% + lan 100px" },
     bristle: { k: "buff", s: "—", n: "Chặn mọi đòn khi xù lông (0.45s) + 0.2s sau · Né/đỡ đòn · 8%×hiệu ứng gây Hoảng Sợ 1.5s · 4s" },
     scent: { k: "buff", s: "—", n: "Lộ diện · +30% tốc đuổi · +15% ST lên mục tiêu <50% máu trong 4s" },
     jugular: { k: "phys", c: 2, h: 1, s: "2× Tấn công", n: "×1.75 nếu mục tiêu chảy máu · hạ gục hoàn hồi chiêu" },
