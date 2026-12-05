@@ -12854,7 +12854,7 @@ const A = { jsx: tn.jsx, jsxs: tn.jsxs, Fragment: tn.Fragment },
       n: "Bạt Tai",
       en: "Bap-Bap-Bap",
       ic: "🖐️",
-      d: "Vả liên tục: 2 giây đầu +40% sát thương & tốc đánh (bắt đầu tính từ đòn trúng đầu tiên), sau đó -60% khi vẫn đánh. Ngừng 2 giây để hồi phong độ.",
+      d: "Vả liên tục: 3 giây đầu +40% sát thương & tốc đánh (bắt đầu tính từ đòn trúng đầu tiên), sau đó -60% khi vẫn đánh. Ngừng 3 giây để hồi phong độ.",
       cd: 0.34,
       wind: 0.05,
       range: 30,
@@ -13531,7 +13531,7 @@ const A = { jsx: tn.jsx, jsxs: tn.jsxs, Fragment: tn.Fragment },
       "Shadow Clones",
       2,
       "👥",
-      5.5,
+      15,
       50,
       "Tạo tối đa 3 phân thân mèo đen đồng minh trong 10 giây; phân thân cũ biến mất khi dùng lại.",
       ["summon", "ally", "phys"],
@@ -20852,10 +20852,10 @@ class Xm {
       return;
     if (s.id === "slap") {
       const now = this.t;
-      (n.slapLast == null || now - n.slapLast > 2) && (n.slapStart = null);
+      (n.slapLast == null || now - n.slapLast > 3) && (n.slapStart = null);
       ((n.slapLast = now),
         (n.slapK =
-          (n.slapStart == null || now - n.slapStart < 2) ? 1.4 : 0.4));
+          (n.slapStart == null || now - n.slapStart < 3) ? 1.4 : 0.4));
     } else n.slapK = 1;
     const i = n.s.as * (n.slapK || 1) * (n.fx.rage ? 1.15 : 1);
     ((n.atkT = s.cd / i),
@@ -21028,8 +21028,6 @@ class Xm {
         break;
       }
       case "thief": {
-        (this.vf("slash", v, _, { a: o, r: U, w: 0.8, c: "#ffe08a", t: 0.14 }),
-          ot("slash"));
         const tg =
           (this.auto || this.atkBtn || this.joy
             ? this.near(n.x, n.y, 235, !0)
@@ -24630,7 +24628,7 @@ Tm.createRoot(document.getElementById("root")).render(
   const RAW_BASIC = {
     claws: { k: "phys", c: 0.275, h: 1, s: "0.275× Tấn công", n: "Nón 0.9 rad · Chảy Máu 4.8/giây (5 tầng) · Tốc đánh cao (hồi 0.16s)" },
     bite: { k: "phys", c: 2.6, h: 1, s: "2.6× Tấn công", n: "Xuyên 45% giáp · Đẩy lùi · AUTO khóa mục tiêu gần nhất" },
-    slap: { k: "phys", c: 0.6, h: 1, s: "0.6× Tấn công (×1.4 trong 2s đầu, ×0.4 sau đó)", n: "Tối đa 2 mục tiêu · Choáng 0.2s · +40% ST/tốc đánh 2s đầu (bắt đầu tính khi trúng đích), sau đó -60% nếu vẫn đánh · ngừng 2s để hồi" },
+    slap: { k: "phys", c: 0.6, h: 1, s: "0.6× Tấn công (×1.4 trong 3s đầu, ×0.4 sau đó)", n: "Tối đa 2 mục tiêu · Choáng 0.2s · +40% ST/tốc đánh 3s đầu (bắt đầu tính khi trúng đích), sau đó -60% nếu vẫn đánh · ngừng 3s để hồi" },
     tail: { k: "magic", c: 0.75, h: 1, s: "0.75× Phép thuật", n: "Độc 5.6/giây (3 tầng) · Tầm xa" },
     hairball: { k: "magic", c: 0.8, h: 3, s: "0.8× Phép thuật ×3", n: "3 đạn · Làm chậm 2.2s" },
     meow: { k: "true", c: 2, h: 1, s: "2× Phép thuật", n: "Nón rộng · Xuyên địch" },
