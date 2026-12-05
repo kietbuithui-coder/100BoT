@@ -17760,7 +17760,7 @@ function Ym(f, n, s) {
                   m(0.47, {
                     ty: "true",
                     quiet: j < 10 && j % 2 === 1,
-                    flat: 1,
+                    flat: 2,
                   }),
                 ),
                 ot("slash"),
@@ -17785,7 +17785,7 @@ function Ym(f, n, s) {
                       .forEach((V) =>
                         f.strike(
                           V,
-                          m(0.47 * fin, { ty: "true", quiet: !0, flat: 1 }),
+                          m(0.47 * fin, { ty: "true", quiet: !0, flat: 2 }),
                         ),
                       ))),
                 g.dead)
@@ -19011,7 +19011,7 @@ function Ym(f, n, s) {
                   for (const vt of circ(at, Nt, catR))
                     f.strike(
                       vt,
-                      m(0.55, {
+                      m(0.7, {
                         quiet: Qt() < 0.7,
                         nm: !0,
                         noProc: Qt() < 0.8,
@@ -24581,7 +24581,7 @@ Tm.createRoot(document.getElementById("root")).render(
   const RAW = {
     sharpen: { k: "buff", s: "—", n: "+40% ST · +25% xuyên giáp · 6s" },
     predpounce: { k: "phys", c: 2.5, h: 1, s: "2.5× Tấn công × Kích thước", n: "Ghim 2s · Suy Yếu 4s · Sát thương tăng theo kích cỡ" },
-    frenzy: { k: "true", c: 0.47, h: 10, s: "0.47× Tấn công/nhịp +1", n: "+1 sát thương mỗi nhát · Lv3 nhát cuối +100% · Lv5 +200% + lan 100px" },
+    frenzy: { k: "true", c: 0.47, h: 10, s: "0.47× Tấn công/nhịp +2", n: "+2 sát thương mỗi nhát · Lv3 nhát cuối +100% · Lv5 +200% + lan 100px" },
     bristle: { k: "buff", s: "—", n: "Chặn mọi đòn khi xù lông (0.45s) + 0.2s sau · Né/đỡ đòn · 8%×hiệu ứng gây Hoảng Sợ 1.5s · 4s" },
     scent: { k: "buff", s: "—", n: "Lộ diện · +30% tốc đuổi · +15% ST lên mục tiêu <50% máu trong 4s" },
     jugular: { k: "phys", c: 2, h: 1, s: "2× Tấn công", n: "×1.75 nếu mục tiêu chảy máu · hạ gục hoàn hồi chiêu" },
@@ -24622,7 +24622,7 @@ Tm.createRoot(document.getElementById("root")).render(
     schrod: { k: "buff", s: "—", n: "6s · 40% né hoàn toàn · đòn kế ×1.8–3.0" },
     catnipapoc: { k: "buff", s: "—", n: "14 + mốc vùng 8s · Cỏ Mèo · Ảo giác 5s" },
     cosmic: { k: "phys", c: 9, h: 1, s: "0.7–1.35× Tấn công (rìa → tâm)", n: "Choáng 1.5s · bán kính 120×size (Lv5 ≈198) · Tâm +35% ST, rìa −30% ST" },
-    rainingcats: { k: "phys", c: 0.55, h: 100, a: true, s: "0.55× Tấn công/mèo", n: "100 mèo (Lv3: 150, Lv5: 200) · 6s · mỗi 0.06s một mèo rơi ngẫu nhiên · Bán kính 104.4×size · mèo rơi bán kính 22" },
+    rainingcats: { k: "phys", c: 0.7, h: 100, a: true, s: "0.7× Tấn công/mèo", n: "100 mèo (Lv3: 150, Lv5: 200) · 6s · mỗi 0.06s một mèo rơi ngẫu nhiên · Bán kính 104.4×size · mèo rơi bán kính 22" },
     omnislash: { k: "magic", c: 0.68, h: 33, a: true, s: "0.68× Phép +3 mỗi 0.15s", n: "5s · thêm 0.55× Phép +3 AoE mỗi 0.18s" },
     lionking: { k: "buff", s: "—", n: "10s · miễn Choáng/Chậm/Sợ · Choáng toàn bộ 0.5s" },
     void: { k: "magic", x: "145.6 / đòn ở size 1.0", s: "6.5× Phép × (size+0.4)", n: "Hút địch · Choáng 0.6s" },
